@@ -14,4 +14,3 @@ def test_decimal_1024():
 def test_decimal_0():
     result = decode_hex_code("0x0")
     assert result == 0
-
