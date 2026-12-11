@@ -7,7 +7,10 @@ authors = [
     { name = "Royat", email = "291496372+Roayt@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
 
 [project.scripts]
 hex-tool = "hex_tool:main"
