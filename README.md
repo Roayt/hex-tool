@@ -1,7 +1,7 @@
 # hex-tool 
 
 hex-tool converts a hexadecimal number into a decimal number.
-For example,`0x400` becomes `1024`.
+For example, `0x400` becomes `1024`.
 
 ## Why hex-tool
 
